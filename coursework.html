@@ -660,6 +660,46 @@
         </details>
         <!-- ===== COURSE END: ANTENNAS ===== -->
 
+        <!-- ===== COURSE START: OPTICAL COMMUNICATIONS ===== -->
+        <details class="course" id="optical-communications">
+          <summary><h3>Optical Communications</h3><span class="what">How light carries data through a fiber, from the source and the glass to the detector at the far end.</span></summary>
+          <dl class="topics">
+            <div><dt>Light and interfaces</dt><dd>Refractive index, reflection and refraction, total internal reflection, and power in decibels and dBm.</dd></div>
+            <div><dt>Optical fibers</dt><dd>Slab and fiber waveguides, acceptance angle and numerical aperture, step-index and graded-index fibers, single-mode and multimode operation, and cutoff wavelength.</dd></div>
+            <div><dt>Dispersion</dt><dd>Material, waveguide, modal and chromatic dispersion, and compensation with special fiber or fiber Bragg gratings.</dd></div>
+            <div><dt>Fiber standards</dt><dd><ul class="tags"><li>G.652</li><li>G.653</li><li>G.655</li></ul></dd></div>
+            <div><dt>Losses and couplers</dt><dd>Coupling, reflection, fiber, splice and connector losses, optical couplers and splitting ratios.</dd></div>
+            <div><dt>Link design</dt><dd>Power and rise time budgets, and fiber testing with an optical time-domain reflectometer.</dd></div>
+            <div><dt>Sources and modulation</dt><dd>LEDs and laser diodes, analog and digital direct modulation, external phase and intensity modulators, and bandwidth against bit rate.</dd></div>
+            <div><dt>Detectors</dt><dd>The photoelectric effect, quantum efficiency and responsivity, PN, PIN and avalanche photodiodes, dark current and rise time.</dd></div>
+            <div><dt>Amplifiers</dt><dd>Booster, in-line and preamplifier roles; gain, saturation and noise figure; erbium-doped fiber, Raman and semiconductor amplifiers.</dd></div>
+            <div><dt>Polarization</dt><dd>Linear, circular and elliptical polarization, Jones and Stokes representations, polarizers and rotators.</dd></div>
+            <div><dt>Connections</dt><dd>Optical fiber also feeds the VDSL access networks in <a href="#internet-technology">Internet technology</a>.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 360 240" role="img" aria-label="Power budget of an optical link: a source at +3 dBm loses 2 dB at coupling, 2 dB in the first connector, 0.25 dB per kilometer over 40 kilometers, 0.5 dB at each of three splices and 1 dB in the last connector. The receiver gets minus 13.5 dBm.">
+              <defs><marker id="a-opt" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="grid" d="M48 61H336"/>
+              <text class="sub end" x="40" y="65">0</text>
+              <path class="grid" d="M48 131H336"/>
+              <text class="sub end" x="40" y="135">−10</text>
+              <text class="sub start" x="8" y="18">Power (dBm)</text>
+              <path class="curve" d="M48 40L48 54L48 68L120 85.5L120 89L192 106.5L192 110L264 127.5L264 131L336 148.5L336 155.5"/>
+              <path class="ln dash" d="M48 215H336"/>
+              <text class="start" x="54" y="44">Source: +3</text>
+              <text class="strong end" x="322" y="174.5">Received: −13.5</text>
+              <text class="start" x="54" y="207">Receiver sensitivity: −22</text>
+              <path class="cross" d="M328 160.5V212"/>
+              <text class="strong end" x="322" y="195.25">Margin: 8.5 dB</text>
+              <text class="sub" x="48" y="235">0 km</text>
+              <text class="sub" x="192" y="235">20 km</text>
+              <text class="sub" x="336" y="235">40 km</text>
+            </svg>
+            <figcaption>An invented power budget for 40 km of fiber with two connectors and three splices. Power falls steadily along the fiber and in steps at each joint. What remains above the receiver sensitivity is the safety margin.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: OPTICAL COMMUNICATIONS ===== -->
+
         <!-- ===== COURSE START: ADVANCED CELLULAR SYSTEMS ===== -->
         <details class="course" id="cellular">
           <summary><h3>Advanced Cellular Systems</h3><span class="what">From GSM to 3G radio access and packet data, with an introduction to 5G New Radio.</span></summary>

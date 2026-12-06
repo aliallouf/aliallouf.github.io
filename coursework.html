@@ -711,8 +711,8 @@
             <div><dt>Circular waveguide</dt><dd>Bessel-function modes, cutoff, attenuation, and how to excite and couple a waveguide.</dd></div>
             <div><dt>Discontinuities and junctions</dt><dd>Changes in width and height, irises, E-plane, H-plane and hybrid tees.</dd></div>
             <div><dt>Resonant cavities</dt><dd>Rectangular and cylindrical cavities, resonant frequencies and quality factor.</dd></div>
-            <div><dt>Scattering matrix</dt><dd>Describing a microwave circuit with S parameters, cascading blocks, and analyzing a discontinuity numerically with the finite element method.</dd></div>
             <div><dt>Laboratory</dt><dd>Components of a microwave bench, a Gunn oscillator, power measurement in dBm and dBW, and waveguide components.</dd></div>
+            <div><dt>Connections</dt><dd>Numerical analysis of waveguide discontinuities is in <a href="#application-programming">application programming in communications</a>.</dd></div>
           </dl>
           <figure>
             <svg class="d" viewBox="0 0 340 164" role="img" aria-label="Cutoff frequencies of a rectangular waveguide 22.86 by 10.16 millimeters: TE10 at 6.56 gigahertz, TE20 at 13.11, TE01 at 14.75 and TE11 at 16.15. The 8.2 to 12.4 gigahertz band lies between the first two, where only one mode propagates.">
@@ -1069,6 +1069,61 @@
           </figure>
         </details>
         <!-- ===== COURSE END: NETWORK PROGRAMMING ===== -->
+
+        <!-- ===== COURSE START: APPLICATION PROGRAMMING IN COMMUNICATIONS ===== -->
+        <details class="course" id="application-programming">
+          <summary><h3>Application Programming in Communications</h3><span class="what">Modeling communication systems and electromagnetic problems on a computer, with MATLAB simulation of MIMO links.</span></summary>
+          <dl class="topics">
+            <div><dt>Electromagnetic problems</dt><dd>Analytical and numerical solution methods, Maxwell and wave equations, boundary conditions, and the elliptic, hyperbolic and parabolic types of partial differential equation.</dd></div>
+            <div><dt>Scattering matrix</dt><dd>Describing a waveguide discontinuity with S parameters and cascading blocks. Related: <a href="#microwaves">microwaves</a>.</dd></div>
+            <div><dt>Finite element method</dt><dd>Dividing a region into triangles, writing an equation for each element, assembling them and solving the system, shown on Laplace&rsquo;s equation.</dd></div>
+            <div><dt>Monte Carlo simulation</dt><dd>Estimating the bit error rate by repeating random trials for each signal-to-noise ratio.</dd></div>
+            <div><dt>Power normalization</dt><dd>Scaling a constellation so that the average symbol power is one.</dd></div>
+            <div><dt>MIMO systems</dt><dd>Diversity and multiplexing gain, capacity, channel estimation, and open-loop and closed-loop operation. Related: <a href="#information-theory">information theory</a>.</dd></div>
+            <div><dt>Space-time coding</dt><dd>The Alamouti code for two transmit antennas.</dd></div>
+            <div><dt>MIMO detection</dt><dd>Maximum likelihood and zero-forcing detectors, and their cost.</dd></div>
+            <div><dt>Precoding</dt><dd>Splitting the channel into parallel subchannels with the singular value decomposition, then beamforming and maximizing the minimum distance between points.</dd></div>
+            <div><dt>MATLAB sessions</dt><dd>Simulating BPSK over a noisy channel, then a 2&times;2 MIMO link with the Alamouti code and maximum likelihood detection, compared with a single-antenna link.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 340 224" role="img" aria-label="Bit error rate of BPSK against signal-to-noise ratio from minus 3 to 8 decibels. Simulated points from 200000 bits each follow the theoretical curve, falling from about 0.24 to about 0.006.">
+              <defs><marker id="a-ber" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="grid" d="M56 20H320"/>
+              <text class="sub end" x="50" y="24">1</text>
+              <path class="grid" d="M56 70H320"/>
+              <text class="sub end" x="50" y="74">0.1</text>
+              <path class="grid" d="M56 120H320"/>
+              <text class="sub end" x="50" y="124">0.01</text>
+              <path class="grid" d="M56 170H320"/>
+              <text class="sub end" x="50" y="174">0.001</text>
+              <text class="sub" x="56" y="192">−3</text>
+              <text class="sub" x="129.5" y="192">0</text>
+              <text class="sub" x="178.5" y="192">2</text>
+              <text class="sub" x="227.5" y="192">4</text>
+              <text class="sub" x="276.5" y="192">6</text>
+              <text class="sub" x="325.5" y="192">8</text>
+              <text class="sub" x="188" y="212">SNR (dB)</text>
+              <text class="sub start" x="8" y="8">Bit error rate</text>
+              <path class="curve" d="M56 51.0357L80.5 53.5299L105 56.478L129.5 59.9773L154 64.1485L178.5 69.1424L203 75.1473L227.5 82.3994L252 91.195L276.5 101.907L301 115.004L325.5 131.077"/>
+              <circle class="dot" cx="56" cy="51.0851" r="3.5"/>
+              <circle class="dot" cx="80.5" cy="53.5647" r="3.5"/>
+              <circle class="dot" cx="105" cy="56.4958" r="3.5"/>
+              <circle class="dot" cx="129.5" cy="59.9855" r="3.5"/>
+              <circle class="dot" cx="154" cy="64.1248" r="3.5"/>
+              <circle class="dot" cx="178.5" cy="69.1264" r="3.5"/>
+              <circle class="dot" cx="203" cy="75.0446" r="3.5"/>
+              <circle class="dot" cx="227.5" cy="82.252" r="3.5"/>
+              <circle class="dot" cx="252" cy="91.3187" r="3.5"/>
+              <circle class="dot" cx="276.5" cy="101.221" r="3.5"/>
+              <circle class="dot" cx="301" cy="114.437" r="3.5"/>
+              <circle class="dot" cx="325.5" cy="131.494" r="3.5"/>
+              <text class="sub start" x="64" y="120">Line: theory</text>
+              <text class="sub start" x="64" y="136">Dots: simulation</text>
+            </svg>
+            <figcaption>A Monte Carlo run written for this page: 200,000 random bits at each point, sent as plus or minus one with Gaussian noise, as in the first MATLAB session.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: APPLICATION PROGRAMMING IN COMMUNICATIONS ===== -->
       </div>
     </section>
 

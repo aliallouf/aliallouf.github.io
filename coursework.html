@@ -429,7 +429,7 @@
             <div><dt>Practical lessons</dt><dd>Hands-on work with a Waspmote sensor board, building toward a small wireless sensor network with source, sink and gateway nodes.</dd></div>
             <div><dt>Waspmote board</dt><dd>Ultra-low-power design, an ATmega1281 with 8 KB of RAM, a real-time clock, and operating modes from ON to Hibernate. Radios from LoRa and ZigBee to Wi-Fi and Bluetooth.</dd></div>
             <div><dt>Embedded C</dt><dd>The setup and loop structure, interrupts, variables and data types, and why C suits small devices.</dd></div>
-            <div><dt>Sensors and libraries</dt><dd>USB and utility libraries, EEPROM storage, analog and digital pins, and temperature, light, humidity and pressure sensors, including a DS18B20 wired with a pull-up resistor.</dd></div>
+            <div><dt>Sensors and libraries</dt><dd>USB and utility libraries, EEPROM storage, analog and digital pins, and temperature, light, humidity and pressure sensors, including a DS18B20 wired with a pull-up resistor. Related: <a href="#measurements">resolution and analog-to-digital conversion</a>.</dd></div>
             <div><dt>Lab exercises</dt><dd>Blinking two LEDs in Morse code, a counter kept in EEPROM, and environmental logging with deep sleep between readings.</dd></div>
           </dl>
           <figure>
@@ -556,6 +556,47 @@
           <p class="related">Related to my <a href="index.html#research">research interest in digital twins</a>.</p>
         </details>
         <!-- ===== COURSE END: SIMULATION AND PERFORMANCE OPTIMIZATION ===== -->
+
+        <!-- ===== COURSE START: MEASUREMENTS ===== -->
+        <details class="course" id="measurements">
+          <summary><h3>Measurements</h3><span class="what">How to measure, how well to trust a result, and how instruments turn real signals into numbers.</span></summary>
+          <dl class="topics">
+            <div><dt>Reporting a result</dt><dd>A best value, an uncertainty and a unit. Accuracy and precision, compatibility between results, and the vocabulary of metrology (VIM).</dd></div>
+            <div><dt>Time and constants</dt><dd>Time can be measured far more accurately than anything else, so other quantities are converted to time when possible. The SI gives universal constants exact values, and leap seconds keep UTC close to Earth&rsquo;s rotation.</dd></div>
+            <div><dt>Resolution and sensitivity</dt><dd>The smallest change an instrument can show, and its ability to react at all. A quantity below the resolution cannot be measured, as with a power supply that reads 0.000 A for a current under 1 mA.</dd></div>
+            <div><dt>Uncertainty</dt><dd>Type A from the statistics of repeated readings, Type B from manufacturer data and experience. Sources include the operator, the model, the instrument and the environment. An uncertainty is written with two significant digits.</dd></div>
+            <div><dt>Instrument accuracy</dt><dd>A specification of the form a percent of reading plus b percent of range. The coefficients depend on the time since calibration (24 hours, 90 days, 1 year) and are adjusted when the temperature leaves 23 &plusmn; 5 &deg;C.</dd></div>
+            <div><dt>Digital multimeter</dt><dd>Ranges and resolution, and what &ldquo;digits and a half&rdquo; means: a 6&frac12;-digit display reaches 1,999,999. Voltage is measured in parallel and current in series, after a warm-up period.</dd></div>
+            <div><dt>True RMS</dt><dd>The value of a steady signal that would heat a resistor as much as the real signal. Meters find it with two thermally coupled resistors and a feedback loop.</dd></div>
+            <div><dt>Multimeter bandwidth</dt><dd>The analog front end behaves like a band-pass filter, so a real meter is not flat at all frequencies. The cutoff is where the reading drops by 3 dB, half the power. Lab: finding that cutoff.</dd></div>
+            <div><dt>Analog-to-digital conversion</dt><dd>Sampling with a sample-and-hold circuit, quantization, then coding. The Nyquist rate, and why sampling repeats the spectrum and can cause aliasing.</dd></div>
+            <div><dt>Converter architectures</dt><dd>Counter-based, tracking, successive approximation (one clock cycle per bit) and flash (all comparisons at once, a thermometer code and possible bubble errors).</dd></div>
+            <div><dt>Converter errors</dt><dd>Offset and gain errors shift and tilt the response without changing the signal&rsquo;s shape. Differential and integral non-linearity distort it. The IEEE 1241 standard defines how to report them.</dd></div>
+            <div><dt>Bench instruments</dt><dd>Reading the datasheets and manuals of a 6&frac12;-digit multimeter, a 20 MHz function and arbitrary waveform generator, and a 60 MHz two-channel digital oscilloscope with 1 GS/s sampling.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 360 252" role="img" aria-label="Transfer function of an ideal 3-bit analog-to-digital converter: a staircase from code 000 to code 111, each step one quantization step q wide, with a dashed straight line through the middle of the steps.">
+              <defs><marker id="a-adc" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M50 210L342 210"/>
+              <path class="cross" d="M50 210L50 30"/>
+              <text class="sub" x="50" y="226">0</text>
+              <text class="sub" x="86" y="226">1q</text>
+              <text class="sub" x="194" y="226">4q</text>
+              <text class="sub" x="338" y="226">8q</text>
+              <text class="sub end" x="44" y="214">000</text>
+              <text class="sub end" x="44" y="118">100</text>
+              <text class="sub end" x="44" y="46">111</text>
+              <text class="sub" x="194" y="244">Input voltage</text>
+              <text class="sub start" x="50" y="18">Output code</text>
+              <path class="fit dash" d="M68 210L320 42"/>
+              <path class="curve" d="M50 210H86V186H122V162H158V138H194V114H230V90H266V66H302V42H338"/>
+              <text class="sub start" x="206" y="160">Solid: output code</text>
+              <text class="sub start" x="206" y="178">Dashed: ideal line</text>
+            </svg>
+            <figcaption>An ideal 3-bit converter. Every input inside one step q gives the same code, which is quantization.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: MEASUREMENTS ===== -->
       </div>
     </section>
 

@@ -1211,6 +1211,106 @@
           </figure>
         </details>
         <!-- ===== COURSE END: MEASUREMENTS AND MEASURING INSTRUMENTS ===== -->
+
+        <!-- ===== COURSE START: MODELING AND SIMULATION OF ANALOG CIRCUITS ===== -->
+        <details class="course" id="circuit-simulation">
+          <summary><h3>Modeling and Simulation of Analog Circuits</h3><span class="what">How a computer analyzes a circuit: forming the equations, solving them, and checking how a design behaves.</span></summary>
+          <dl class="topics">
+            <div><dt>Computer-aided design</dt><dd>Why circuits are analyzed on a computer, and what it draws on: circuit theory, numerical analysis, graph theory, device physics and statistics.</dd></div>
+            <div><dt>Modeling and simulation</dt><dd>Models at several levels of abstraction, from system to transistor, with structural and behavioral views. Event-driven and time-continuous simulation.</dd></div>
+            <div><dt>Circuit equations</dt><dd>Nodal analysis with an element stamp for each component, modified nodal analysis for voltage sources and controlled sources, and the graph-based and sparse tableau alternatives.</dd></div>
+            <div><dt>Linear systems</dt><dd>Gaussian elimination and LU decomposition, and the iterative Gauss&ndash;Jacobi and Gauss&ndash;Seidel methods. Inverting the matrix or using Cramer&rsquo;s rule is far too costly.</dd></div>
+            <div><dt>Nonlinear DC analysis</dt><dd>Newton&ndash;Raphson iteration with a Jacobian matrix, applied to a diode circuit. It converges quickly but can fail from a poor starting guess. A piecewise-linear method is the alternative.</dd></div>
+            <div><dt>Transient analysis</dt><dd>Forward Euler, backward Euler, the trapezoidal rule and Gear&rsquo;s method turn differential equations into algebraic ones. Backward Euler suits circuits, with Newton&ndash;Raphson for nonlinear ones.</dd></div>
+            <div><dt>SPICE and PSPICE</dt><dd>Netlist element and model statements, scale factors, and the DC sweep, AC, transient, operating-point and transfer-function analyses, with print and plot output. Also Monte Carlo, worst-case and noise analysis.</dd></div>
+            <div><dt>Device models</dt><dd>Diode, bipolar transistor (Ebers&ndash;Moll and Gummel&ndash;Poon) and MOSFET models, with temperature effects.</dd></div>
+            <div><dt>Sensitivity analysis</dt><dd>How a response changes when a component value changes, normalized sensitivities, and computing them with Tellegen&rsquo;s theorem and the adjoint network.</dd></div>
+            <div><dt>Poles and zeros</dt><dd>Found as the roots of the transfer-function polynomials, or as a generalized eigenvalue problem.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 216" role="img" aria-label="Newton-Raphson iteration on an invented example, f of x equals x squared minus 2, starting at x equals 3. Each tangent line meets the axis closer to the root, 1.41, with iterates 3, 1.83 and 1.46.">
+              <defs><marker id="a-nr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M30 170L312 170"/>
+              <path class="cross" d="M40 16L40 214"/>
+              <path class="curve" d="M40 214.0L48 213.8L56 213.1L64 212.0L72 210.5L80 208.5L88 206.1L96 203.2L104 199.9L112 196.2L120 192.0L128 187.4L136 182.3L144 176.8L152 170.9L160 164.5L168 157.7L176 150.4L184 142.7L192 134.6L200 126.0L208 117.0L216 107.5L224 97.6L232 87.3L240 76.5L248 65.3L256 53.6L264 41.5L272 29.0L280 16.0L288 2.6"/>
+              <path class="grid" d="M280.0 170L280.0 16.0"/>
+              <path class="fit dash" d="M280.0 16.0L186.7 170"/>
+              <circle class="dot" cx="280.0" cy="16.0" r="3.5"/>
+              <path class="grid" d="M186.7 170L186.7 140.1"/>
+              <path class="fit dash" d="M186.7 140.1L157.0 170"/>
+              <circle class="dot" cx="186.7" cy="140.1" r="3.5"/>
+              <path class="grid" d="M157.0 170L157.0 167.0"/>
+              <path class="fit dash" d="M157.0 167.0L153.2 170"/>
+              <circle class="dot" cx="157.0" cy="167.0" r="3.5"/>
+              <text class="sub" x="280.0" y="190">x0</text>
+              <text class="sub" x="186.7" y="190">x1</text>
+              <text class="sub" x="157.0" y="190">x2</text>
+              <text class="sub" x="153.1" y="206">root</text>
+              <text class="sub start" x="60" y="24">f(x) = x&sup2; &minus; 2</text>
+              <text class="sub start" x="60" y="42">Dashed: tangent lines</text>
+            </svg>
+            <figcaption>Newton&ndash;Raphson on an invented example. Each tangent line meets the axis closer to the root, and the guesses 3, 1.83 and 1.46 close in on 1.41.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: MODELING AND SIMULATION OF ANALOG CIRCUITS ===== -->
+
+        <!-- ===== COURSE START: PULSE CIRCUITS ===== -->
+        <details class="course" id="pulse-circuits">
+          <summary><h3>Pulse Circuits</h3><span class="what">Shaping pulses with diodes and capacitors, and generating them with transistors and operational amplifiers.</span></summary>
+          <dl class="topics">
+            <div><dt>Differentiating circuits</dt><dd>An RC or LR circuit with a time constant much shorter than the pulse width turns a pulse into sharp spikes. Worked problems choose R, C and L for a given decay.</dd></div>
+            <div><dt>Clipping and limiting</dt><dd>Diode circuits that cut a waveform above or below a chosen level. The transfer characteristic has breakpoints, and the design uses the diode&rsquo;s forward and reverse resistance and the source resistance.</dd></div>
+            <div><dt>Level shifting</dt><dd>Adding a direct-current level so that a waveform sits where it is wanted: negative and positive clamps, clamping to a set level, and inputs whose amplitude grows or shrinks.</dd></div>
+            <div><dt>Pulse generators</dt><dd>Classified by their stable states: bistable, monostable and astable. They rely on positive feedback, and triggering happens at set input levels.</dd></div>
+            <div><dt>Transistor circuits</dt><dd>A bistable built from two cross-coupled inverters, then the monostable and astable versions, with the saturated and cut-off voltages worked out.</dd></div>
+            <div><dt>Operational amplifier circuits</dt><dd>The op-amp as a comparator, and the Schmitt trigger. With feedback factor K and open-loop gain A, K&times;A below 1 gives an amplifier, 1 gives a bistable and above 1 gives a trigger with hysteresis. Also an astable generator.</dd></div>
+            <div><dt>Labs</dt><dd>Plotting the hysteresis curve of a transistor Schmitt trigger and of one built with a 741 op-amp.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 330 244" role="img" aria-label="Hysteresis of a Schmitt trigger: with a rising input the output jumps up at the upper threshold, and with a falling input it jumps down at a lower threshold, so the two paths differ.">
+              <defs><marker id="a-hys" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M30 115L312 115"/>
+              <path class="cross" d="M170 20L170 206"/>
+              <text class="sub end" x="310" y="106">Input</text>
+              <text class="sub start" x="176" y="22">Output</text>
+              <path class="curve" d="M30 180H215V50H310"/>
+              <path class="fit dash" d="M310 56H125V174H30"/>
+              <text class="sub start" x="222" y="152">Switches up here</text>
+              <text class="sub end" x="120" y="92">Switches down here</text>
+              <text class="sub start" x="36" y="222">Solid: input rising</text>
+              <text class="sub start" x="36" y="238">Dashed: input falling</text>
+            </svg>
+            <figcaption>A Schmitt trigger drawn for this page, with made-up thresholds. The output changes only when the input crosses the threshold in the direction of travel.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: PULSE CIRCUITS ===== -->
+
+        <!-- ===== COURSE START: INTEGRATED CIRCUITS ===== -->
+        <details class="course" id="integrated-circuits">
+          <summary><h3>Integrated Circuits</h3><span class="what">How resistors, capacitors and transistors are built on a chip, and the first building blocks of analog design.</span></summary>
+          <dl class="topics">
+            <div><dt>Bipolar technology</dt><dd>Devices are built in isolated n-type islands on a p-type substrate, kept apart by reverse-biased junctions and joined with aluminum.</dd></div>
+            <div><dt>Bipolar components</dt><dd>Diffused resistors, described by sheet resistance, diffused capacitors, and transistors including multi-emitter and multi-collector forms.</dd></div>
+            <div><dt>MOS components</dt><dd>N-channel and P-channel enhancement MOSFETs, and the MOS capacitor, whose value depends on the oxide thickness and plate area.</dd></div>
+            <div><dt>Reference sources</dt><dd>Voltage references from a resistor divider or a diode-connected transistor, and how much they change when the supply changes.</dd></div>
+            <div><dt>Current sources and mirrors</dt><dd>A reference current copied to one or more outputs by master and slave transistors.</dd></div>
+            <div><dt>Differential amplifiers</dt><dd>The integrated differential pair, with a current mirror as its load.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 222" role="img" aria-label="Cross-section sketch of a bipolar integrated circuit: two n-type islands on a p-type substrate, separated by a p-type wall. Reverse-biased p-n junctions isolate each island.">
+              <defs><marker id="a-iso" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <rect class="box soft" x="20" y="150" width="280" height="44" rx="5"/><text x="160" y="176.5">P-type substrate</text>
+              <rect class="box hl" x="40" y="80" width="100" height="70" rx="5"/><text x="90" y="119.5">N island</text>
+              <rect class="box soft" x="140" y="80" width="40" height="70" rx="5"/><text x="160" y="119.5">P</text>
+              <rect class="box hl" x="180" y="80" width="100" height="70" rx="5"/><text x="230" y="119.5">N island</text>
+              <text class="sub" x="90" y="66">device</text>
+              <text class="sub" x="230" y="66">device</text>
+              <text class="sub" x="160" y="212">Reverse-biased junctions keep the islands apart</text>
+            </svg>
+            <figcaption>A sketch of the isolation idea, not to scale.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: INTEGRATED CIRCUITS ===== -->
       </div>
     </section>
 

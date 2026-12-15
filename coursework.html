@@ -1311,6 +1311,43 @@
           </figure>
         </details>
         <!-- ===== COURSE END: INTEGRATED CIRCUITS ===== -->
+
+        <!-- ===== COURSE START: DIGITAL IMAGE PROCESSING ===== -->
+        <details class="course" id="digital-image-processing">
+          <summary><h3>Digital Image Processing</h3><span class="what">How a picture is captured, stored and improved, first pixel by pixel, then with neighborhood filters and in the frequency domain.</span></summary>
+          <dl class="topics">
+            <div><dt>Introduction and history</dt><dd>The first photograph in 1826, the first scanned digital image in 1957, the first digital camera in 1975 and the first phone-camera photo in 1997. Applications range from medicine and industrial inspection to astronomy, security and remote sensing.</dd></div>
+            <div><dt>Imaging across the spectrum</dt><dd>Images exist well beyond visible light: gamma rays for nuclear medicine, X-rays for CT and inspection, ultraviolet for microscopy, infrared for thermal maps, microwaves for radar and radio waves for MRI.</dd></div>
+            <div><dt>Capturing an image</dt><dd>A light source, a scene and an imaging device with an aperture, a lens system and a light-sensitive surface. The pinhole camera maps a 3D point (X, Y, Z) to image coordinates proportional to X/Z and Y/Z. Sensors come as a single element, a strip or ring, or a 2D array, in CCD or CMOS technology.</dd></div>
+            <div><dt>Digitization</dt><dd>Sampling picks the pixel grid and sets the spatial resolution. Quantization turns brightness into a limited number of levels, set by the bit depth, so 8 bits per pixel gives 256 levels. The same two steps appear in <a href="#measurements">analog-to-digital conversion</a>.</dd></div>
+            <div><dt>Image types and formats</dt><dd>Binary, grayscale, true-color RGB and indexed images with a color map. Resolution is quoted in dpi, ppi or pixels per kilometer depending on the device. Common formats are TIFF, GIF, PNG, JPEG, BMP and DICOM for medical images.</dd></div>
+            <div><dt>Pixel arithmetic and logic</dt><dd>Adding, subtracting, multiplying and dividing images or constants, with rescaling when values overflow. Alpha blending mixes two images. Logical operations work bit by bit, the negative reveals detail in dark areas, and bit-plane slicing separates the bit levels.</dd></div>
+            <div><dt>Gray-level operations</dt><dd>Reducing the number of levels, thresholding to a binary image, and slicing a range of levels. Point transfer functions reshape contrast: logarithmic, exponential and power-law (gamma), including the correction for a display that does not respond linearly.</dd></div>
+            <div><dt>Histograms</dt><dd>The count of pixels at each gray level, which says nothing about where they sit. It reveals under- or over-exposure. Stretching spreads the range linearly, and equalization uses the cumulative histogram to flatten the distribution. The lecture works it through on an 8 by 8 block of pixels.</dd></div>
+            <div><dt>Spatial filtering</dt><dd>A mask slides over the image and each output pixel is a weighted sum of its neighbors, by convolution or correlation. Borders need padding (zero, constant, wrap, replicate or mirror). Noise types include salt and pepper, Gaussian, speckle and periodic. Mean, weighted-mean and Gaussian filters smooth the image.</dd></div>
+            <div><dt>Nonlinear filters</dt><dd>Minimum, maximum, median and weighted-median filters. The median removes salt-and-pepper noise and keeps edges better than the mean. An edge-preserving smoothing filter picks the neighboring window with the lowest variance.</dd></div>
+            <div><dt>Sharpening and edges</dt><dd>Edges are found with derivatives. The Laplacian is a second-derivative filter, and subtracting it from the image sharpens it, which also folds into a single 3 by 3 kernel. First-derivative methods use the gradient with the Prewitt and Sobel kernels. The Laplacian of Gaussian and the difference of Gaussians smooth first.</dd></div>
+            <div><dt>Fourier transform</dt><dd>Fourier series for periodic signals and the transform for the others. Sampling leads to the discrete transform, then to its 2D form with a centered spectrum, whose properties include scaling, symmetry and rotation. Filtering in the spatial domain by convolution becomes multiplication in the frequency domain.</dd></div>
+            <div><dt>Frequency-domain filters</dt><dd>Low-pass filters (ideal, Butterworth, Gaussian) blur the image. The ideal one causes ringing, and the cutoff can be chosen as the share of image power it keeps. High-pass versions sharpen. Band-reject and notch filters remove periodic noise, which shows as symmetric spikes in the spectrum.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 232" role="img" aria-label="Power-law gray-level transfer curves. A gamma below 1 lifts dark values and brightens the image, a gamma above 1 does the opposite, and the dashed diagonal leaves the image unchanged.">
+              <defs><marker id="a-gam" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M50 190L300 190"/>
+              <path class="cross" d="M50 190L50 24"/>
+              <text class="sub end" x="300" y="208">Input level</text>
+              <text class="sub start" x="56" y="22">Output level</text>
+              <path class="fit dash" d="M50.0 190.0L62.0 182.0L74.0 174.0L86.0 166.0L98.0 158.0L110.0 150.0L122.0 142.0L134.0 134.0L146.0 126.0L158.0 118.0L170.0 110.0L182.0 102.0L194.0 94.0L206.0 86.0L218.0 78.0L230.0 70.0L242.0 62.0L254.0 54.0L266.0 46.0L278.0 38.0L290.0 30.0"/>
+              <path class="curve" d="M50.0 190.0L62.0 154.2L74.0 139.4L86.0 128.0L98.0 118.4L110.0 110.0L122.0 102.4L134.0 95.3L146.0 88.8L158.0 82.7L170.0 76.9L182.0 71.3L194.0 66.1L206.0 61.0L218.0 56.1L230.0 51.4L242.0 46.9L254.0 42.5L266.0 38.2L278.0 34.1L290.0 30.0"/>
+              <path class="curve" d="M50.0 190.0L62.0 189.6L74.0 188.4L86.0 186.4L98.0 183.6L110.0 180.0L122.0 175.6L134.0 170.4L146.0 164.4L158.0 157.6L170.0 150.0L182.0 141.6L194.0 132.4L206.0 122.4L218.0 111.6L230.0 100.0L242.0 87.6L254.0 74.4L266.0 60.4L278.0 45.6L290.0 30.0"/>
+              <text class="sub start" x="64" y="58">gamma 0.5: brighter</text>
+              <text class="sub start" x="214" y="168">gamma 2: darker</text>
+              <text class="sub start" x="56" y="222">Dashed: no change</text>
+            </svg>
+            <figcaption>Gray-level transfer curves drawn for this page. The curve for gamma 0.5 lifts dark values, and the one for gamma 2 darkens them.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: DIGITAL IMAGE PROCESSING ===== -->
       </div>
     </section>
 

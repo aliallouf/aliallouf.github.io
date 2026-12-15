@@ -570,7 +570,7 @@
             <div><dt>True RMS</dt><dd>The value of a steady signal that would heat a resistor as much as the real signal. Meters find it with two thermally coupled resistors and a feedback loop.</dd></div>
             <div><dt>Multimeter bandwidth</dt><dd>The analog front end behaves like a band-pass filter, so a real meter is not flat at all frequencies. The cutoff is where the reading drops by 3 dB, half the power. Lab: finding that cutoff.</dd></div>
             <div><dt>Analog-to-digital conversion</dt><dd>Sampling with a sample-and-hold circuit, quantization, then coding. The Nyquist rate, and why sampling repeats the spectrum and can cause aliasing.</dd></div>
-            <div><dt>Converter architectures</dt><dd>Counter-based, tracking, successive approximation (one clock cycle per bit) and flash (all comparisons at once, a thermometer code and possible bubble errors).</dd></div>
+            <div><dt>Converter architectures</dt><dd>Counter-based, tracking, successive approximation (one clock cycle per bit) and flash (all comparisons at once, a thermometer code and possible bubble errors). Related: <a href="#measuring-instruments">the converters in my Latakia instruments course</a>.</dd></div>
             <div><dt>Converter errors</dt><dd>Offset and gain errors shift and tilt the response without changing the signal&rsquo;s shape. Differential and integral non-linearity distort it. The IEEE 1241 standard defines how to report them.</dd></div>
             <div><dt>Bench instruments</dt><dd>Reading the datasheets and manuals of a 6&frac12;-digit multimeter, a 20 MHz function and arbitrary waveform generator, and a 60 MHz two-channel digital oscilloscope with 1 GS/s sampling.</dd></div>
           </dl>
@@ -1171,6 +1171,46 @@
           </figure>
         </details>
         <!-- ===== COURSE END: APPLICATION PROGRAMMING IN COMMUNICATIONS ===== -->
+
+        <!-- ===== COURSE START: MEASUREMENTS AND MEASURING INSTRUMENTS ===== -->
+        <details class="course" id="measuring-instruments">
+          <summary><h3>Measurements and Measuring Instruments</h3><span class="what">Instrument types and their quality, then the meters, scopes and converters that turn physical quantities into readings.</span></summary>
+          <dl class="topics">
+            <div><dt>Instrument types</dt><dd>Active and passive, null and deflection, analog and digital, smart and non-smart instruments.</dd></div>
+            <div><dt>Static characteristics</dt><dd>Accuracy, precision and repeatability, tolerance, range, sensitivity, threshold, resolution and linearity. Zero drift and sensitivity drift when conditions change.</dd></div>
+            <div><dt>Dynamic characteristics</dt><dd>Zero-order, first-order and second-order instruments. A first-order instrument reaches 63 percent of its final value after one time constant. Why calibration is needed.</dd></div>
+            <div><dt>Error statistics</dt><dd>Histograms, the probability density of errors and the Gaussian distribution with its standard deviation.</dd></div>
+            <div><dt>Analog meters</dt><dd>The moving-coil mechanism. The deflection settles where the measurement torque balances the restoring torque, with inertia and braking torques shaping the motion.</dd></div>
+            <div><dt>Digital voltmeters</dt><dd>An analog-to-digital converter, a decade counter and a display. Single-slope, dual-slope, voltage-to-frequency and successive-approximation designs.</dd></div>
+            <div><dt>Oscilloscopes</dt><dd>Analog scopes with a cathode-ray tube, electron gun, deflection plates and a sawtooth sweep. Digital storage scopes that sample, store and process the signal. Passive, active, differential and current probes.</dd></div>
+            <div><dt>Digital-to-analog converters</dt><dd>Weighted-resistor, R-2R ladder, resistor-string and current-steering designs. Example: the code 1010 with a 10 V reference gives &minus;6.25 V.</dd></div>
+            <div><dt>Analog-to-digital converters</dt><dd>Flash (an 8-bit converter needs 255 comparators), digital ramp, successive approximation, tracking, integrating and delta-sigma. Related: <a href="#measurements">the same converters in the Calabria measurements course</a>.</dd></div>
+            <div><dt>Sensors</dt><dd>Choosing a sensor from its output, impedance and excitation, with a thermistor as an example. Position, speed, force, pressure, flow, sound, humidity, light, radiation, temperature and chemical sensors.</dd></div>
+            <div><dt>Power measurement</dt><dd>Direct-current power with a voltmeter and an ammeter, and the error each wiring order adds. The electrodynamometer wattmeter, alternating-current power, and three-phase power with several wattmeters.</dd></div>
+            <div><dt>Bridges and cable faults</dt><dd>The balance equation of a four-arm bridge, measuring self-inductance, and locating a fault along a cable.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 214" role="img" aria-label="Dual-slope conversion: the integrator output rises for a fixed time to a height proportional to the input, then falls at a fixed rate. A larger input rises higher and takes longer to return to zero than a smaller one.">
+              <defs><marker id="a-dual" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M50 180L304 180"/>
+              <path class="cross" d="M50 180L50 30"/>
+              <text class="sub start" x="50" y="18">Integrator output</text>
+              <text class="sub end" x="312" y="172">Time</text>
+              <path class="cross" d="M60 190L160 190"/>
+              <path class="cross" d="M60 186L60 194"/>
+              <path class="cross" d="M160 186L160 194"/>
+              <text class="sub" x="110" y="206">Fixed time</text>
+              <text class="sub" x="210" y="198">sooner</text>
+              <text class="sub" x="262" y="198">later</text>
+              <path class="fit dash" d="M60 180L160 115L210 180"/>
+              <path class="curve" d="M60 180L160 50L260 180"/>
+              <text class="sub start" x="176" y="40">Solid: larger input</text>
+              <text class="sub start" x="176" y="56">Dashed: smaller input</text>
+            </svg>
+            <figcaption>Dual-slope conversion. The input is integrated for a fixed time, then a reference of opposite sign brings the output back to zero. The time that takes is proportional to the input.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: MEASUREMENTS AND MEASURING INSTRUMENTS ===== -->
       </div>
     </section>
 

@@ -1348,6 +1348,45 @@
           </figure>
         </details>
         <!-- ===== COURSE END: DIGITAL IMAGE PROCESSING ===== -->
+
+        <!-- ===== COURSE START: MODELING OF DIGITAL CIRCUITS AND SYSTEMS ===== -->
+        <details class="course" id="digital-modeling">
+          <summary><h3>Modeling of Digital Circuits and Systems</h3><span class="what">Describing digital hardware in VHDL, from a half adder to state machines, and the programmable devices it targets.</span></summary>
+          <dl class="topics">
+            <div><dt>Programmable logic</dt><dd>Digital systems range from standard logic and ASICs to programmable devices. Simple devices, complex devices and FPGAs differ in size and structure, and an FPGA design follows a flow from description to a programmed chip.</dd></div>
+            <div><dt>Design units</dt><dd>A VHDL description pairs an entity, which lists the ports and their modes, with an architecture that gives the behavior. Libraries and packages supply types, and the IEEE standard logic type has nine values, not just 0 and 1.</dd></div>
+            <div><dt>Data types and operators</dt><dd>Objects are signals, variables and constants. Operators cover assignment, logic, arithmetic, shifts and comparison. The standard types include bit, standard logic, signed and unsigned, with conversion functions between them.</dd></div>
+            <div><dt>Arrays and records</dt><dd>One- and two-dimensional arrays, user-defined types, and records. Exercises decide which assignments are legal, which comes down to matching types and indices.</dd></div>
+            <div><dt>Attributes and generics</dt><dd>Predefined attributes report ranges, positions and signal events, such as detecting a clock edge. A generic makes a description reusable, for example for any word width.</dd></div>
+            <div><dt>Concurrent statements</dt><dd>Statements outside a process run in parallel: signal assignments with operators, conditional assignment with when and else, selected assignment with with, select and when, and generate loops.</dd></div>
+            <div><dt>Processes and sequential statements</dt><dd>Inside a process the statements run in order: if, case, wait and loops with exit and next. A sensitivity list or a wait statement decides when the process runs, and the choice separates combinational from registered circuits.</dd></div>
+            <div><dt>Subprograms and packages</dt><dd>Functions return a value and procedures can return several. Both can live in a package for reuse across designs.</dd></div>
+            <div><dt>Structural modeling</dt><dd>A design is built from components connected with port maps, either by position or by name, and generate statements repeat them. Exercises build a four-bit adder from full adders and a counter from identical cells.</dd></div>
+            <div><dt>Memory</dt><dd>A read-only memory is a constant array indexed by the address. A memory with M address lines holds 2<sup>M</sup> words.</dd></div>
+            <div><dt>State machines</dt><dd>The state register, the next-state logic and the output logic are written as separate parts. Moore machines depend on the state alone, and Mealy machines also depend on the input. Examples include a BCD counter, a sequence detector and a controller with idle, read and write states.</dd></div>
+            <div><dt>Practice</dt><dd>Exercise sessions covered logic blocks such as half and full adders, a comparator, an encoder, an adder-subtractor, state machines and simulation of the results.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 196" role="img" aria-label="A three-state machine that detects two ones in a row. Each input 1 advances one state, the third state sets the output to 1, and an input 0 returns the machine to the first state.">
+              <defs><marker id="a-fsm" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <rect class="box soft" x="20" y="50" width="76" height="44" rx="5"/><text x="58" y="76.5">S0</text>
+              <rect class="box soft" x="122" y="50" width="76" height="44" rx="5"/><text x="160" y="76.5">S1</text>
+              <rect class="box hl" x="224" y="50" width="76" height="44" rx="5"/><text x="262" y="76.5">S2</text>
+              <path class="ln" d="M96 72L122 72" marker-end="url(#a-fsm)"/>
+              <path class="ln" d="M198 72L224 72" marker-end="url(#a-fsm)"/>
+              <text class="sub" x="109" y="64">1</text>
+              <text class="sub" x="211" y="64">1</text>
+              <path class="fit dash" fill="none" d="M160 94V126H58V94" marker-end="url(#a-fsm)"/>
+              <path class="fit dash" fill="none" d="M262 94V152H40V94" marker-end="url(#a-fsm)"/>
+              <text class="sub" x="160" y="120">0</text>
+              <text class="sub" x="262" y="146">0</text>
+              <text class="sub" x="262" y="36">output = 1</text>
+              <text class="sub" x="160" y="184">Input 0 returns to S0</text>
+            </svg>
+            <figcaption>An invented example drawn for this page: a three-state machine that raises its output after two ones in a row.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: MODELING OF DIGITAL CIRCUITS AND SYSTEMS ===== -->
       </div>
     </section>
 

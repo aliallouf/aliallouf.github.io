@@ -651,6 +651,42 @@
         </details>
         <!-- ===== COURSE END: ADVANCED CELLULAR SYSTEMS ===== -->
 
+        <!-- ===== COURSE START: ADVANCED SIGNAL PROCESSING ===== -->
+        <details class="course" id="advanced-signal-processing">
+          <summary><h3>Advanced Signal Processing</h3><span class="what">The mathematics of discrete-time signals and systems, from sampling to the Fourier and Z transforms.</span></summary>
+          <dl class="topics">
+            <div><dt>Signals and sampling</dt><dd>Analog, discrete and digital signals. Ideal impulse sampling and natural sampling, the spectrum of a sampled signal, and recovery with an ideal low-pass filter once the sampling rate is at least twice the bandwidth. Below that rate, aliasing appears.</dd></div>
+            <div><dt>Discrete-time signals</dt><dd>Representing a sequence graphically, in a table, as a function or as a list. The basic signals are the unit impulse, step, ramp and exponential, and signals are classified by symmetry, periodicity and energy or power.</dd></div>
+            <div><dt>Discrete-time systems</dt><dd>Block diagrams built from adders, multipliers and unit delays. Systems are classed as static or dynamic, linear or not, causal or not, and stable or not.</dd></div>
+            <div><dt>Linear time-invariant systems</dt><dd>A system is described by its impulse response. The output is the convolution of input and impulse response, and the step response follows from it.</dd></div>
+            <div><dt>Difference equations</dt><dd>Recursive and non-recursive systems described by difference equations with constant coefficients, such as the running average. Realization structures include the direct forms, and correlation compares two signals.</dd></div>
+            <div><dt>Discrete-time Fourier transform</dt><dd>The spectrum of a discrete signal, periodic with period 2&pi;. Its inverse, the power spectral density and Parseval&rsquo;s relation, and properties such as linearity, time and frequency shift, and time reversal.</dd></div>
+            <div><dt>Discrete Fourier transform</dt><dd>The finite-length version, written as a matrix operation. Its properties include circular shift and circular convolution, which allow linear filtering through the transform.</dd></div>
+            <div><dt>Fast Fourier transform</dt><dd>The computation drops from N squared to N log N with decimation in time or in frequency, built from the butterfly diagram. The lecture compares the cost of the two transforms.</dd></div>
+            <div><dt>Z transform</dt><dd>A generalization of the Fourier transform with a region of convergence. Direct and inverse transforms, properties, and inversion by partial fractions.</dd></div>
+            <div><dt>Z transform for systems</dt><dd>The one-sided transform, the link to the Fourier transform, and the transfer function. Causality and stability are read from the poles, which must lie inside the unit circle. Systems can be realized starting from the transfer function.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 236" role="img" aria-label="Pole-zero plot in the z plane for an invented system: a unit circle, two poles inside it and one zero. A causal system is stable when all its poles lie inside the unit circle.">
+              <defs><marker id="a-zp" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M40 112L280 112"/>
+              <path class="cross" d="M160 22L160 202"/>
+              <circle class="curve" cx="160" cy="112" r="80" fill="none"/>
+              <circle class="dot" cx="126" cy="86" r="4"/>
+              <circle class="dot" cx="126" cy="138" r="4"/>
+              <circle class="box hl" cx="190" cy="112" r="4.5"/>
+              <text class="sub end" x="284" y="104">Real</text>
+              <text class="sub start" x="166" y="30">Imaginary</text>
+              <text class="sub start" x="246" y="130">unit circle</text>
+              <text class="sub" x="126" y="164">poles</text>
+              <text class="sub" x="190" y="136">zero</text>
+              <text class="sub" x="160" y="226">Poles inside the circle: stable and causal</text>
+            </svg>
+            <figcaption>A pole-zero plot with invented values, drawn for this page.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: ADVANCED SIGNAL PROCESSING ===== -->
+
         <!-- ===== COURSE START: ANTENNAS ===== -->
         <details class="course" id="antennas">
           <summary><h3>Antennas</h3><span class="what">How antennas radiate, and how their shape and arrangement direct the beam.</span></summary>

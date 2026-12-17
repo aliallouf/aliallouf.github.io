@@ -824,6 +824,39 @@
         </details>
         <!-- ===== COURSE END: COMPUTER NETWORKS ===== -->
 
+        <!-- ===== COURSE START: DIGITAL COMMUNICATIONS ===== -->
+        <details class="course" id="digital-communications">
+          <summary><h3>Digital Communications</h3><span class="what">How digital data is formatted, sent and detected over a noisy channel, and how the design choices trade bandwidth against error rate.</span></summary>
+          <dl class="topics">
+            <div><dt>Signals and spectra</dt><dd>Why digital transmission is attractive, the block diagram of a digital system, classification of signals, spectral density, autocorrelation, random signals, transmission through linear systems, and the bandwidth of digital data.</dd></div>
+            <div><dt>Formatting and baseband</dt><dd>Text is coded into characters and symbols, with M-ary signaling when each symbol carries several bits. Analog sources are sampled at the Nyquist rate and quantized. Pulse code modulation, uniform and nonuniform quantization and baseband pulse waveforms follow.</dd></div>
+            <div><dt>Sources of corruption</dt><dd>Quantization noise, saturation and timing jitter on the sampling side, and channel noise and intersymbol interference on the channel side. The signal-to-noise ratio of quantized pulses.</dd></div>
+            <div><dt>Detection in noise</dt><dd>Demodulation recovers the waveform and detection decides which symbol was sent. The maximum-likelihood receiver compares the received value with a threshold, and the Eb/N0 ratio is the natural measure of signal quality. See also <a href="#information-theory">Information Theory and Coding</a>.</dd></div>
+            <div><dt>Matched filter</dt><dd>The receiving filter that maximizes the signal-to-noise ratio at the decision instant, realized as a correlator. The error probability for unipolar and bipolar signaling follows from it.</dd></div>
+            <div><dt>Intersymbol interference</dt><dd>Pulses spread by a band-limited channel overlap their neighbors. Nyquist pulse shaping removes the interference, and equalization compensates what the channel adds.</dd></div>
+            <div><dt>Bandpass modulation</dt><dd>Modulating moves a signal to a carrier frequency for practical antennas, frequency sharing and interference resistance. Phase, frequency and amplitude shift keying and combinations, with the phasor view of a sinusoid.</dd></div>
+            <div><dt>Coherent and noncoherent detection</dt><dd>Decision regions and the correlation receiver, then detection with and without phase knowledge. The complex envelope describes bandpass signals, and the error performance of the binary schemes is compared.</dd></div>
+            <div><dt>M-ary signaling</dt><dd>PAM, PSK and QAM constellations, with symbol error performance for M above 2. Continuous-phase frequency-shift keying, minimum-shift keying, offset QPSK and Gaussian MSK trade a smoother phase against bandwidth.</dd></div>
+            <div><dt>Modulation and coding trade-offs</dt><dd>The designer works between the Nyquist minimum bandwidth and the Shannon&ndash;Hartley capacity. The error probability and bandwidth efficiency planes show what is gained and what it costs, for orthogonal and for nonorthogonal signaling. Bandwidth-efficient modulation and coded modulation for band-limited channels.</dd></div>
+            <div><dt>Multiplexing and multiple access</dt><dd>Sharing the channel by frequency, time, code, space or polarization. Examples include frequency-division multiplexing of voice channels, time-division multiple access for satellites, and wavelength-division multiplexing on <a href="#optical-communications">optical links</a>. The telephone hierarchy (DS-1), ADSL and SONET are covered.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 210" role="img" aria-label="Two bell-shaped noise distributions centered on the two possible received levels, with a decision threshold midway between them. The overlapping tails show why noise causes bit errors.">
+              <defs><marker id="a-det" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M20 160L300 160"/>
+              <path class="curve" d="M22.0 159.8L26.6 159.7L31.2 159.4L35.8 159.0L40.4 158.3L45.0 157.1L49.6 155.3L54.2 152.7L58.8 148.9L63.4 143.8L68.0 137.0L72.6 128.5L77.2 118.3L81.8 106.6L86.4 93.8L91.0 80.6L95.6 67.9L100.2 56.6L104.8 47.7L109.4 42.0L114.0 40.0L118.6 42.0L123.2 47.7L127.8 56.6L132.4 67.9L137.0 80.6L141.6 93.8L146.2 106.6L150.8 118.3L155.4 128.5L160.0 137.0L164.6 143.8L169.2 148.9L173.8 152.7L178.4 155.3L183.0 157.1L187.6 158.3L192.2 159.0L196.8 159.4L201.4 159.7L206.0 159.8L210.6 159.9L215.2 160.0L219.8 160.0L224.4 160.0L229.0 160.0L233.6 160.0L238.2 160.0L242.8 160.0L247.4 160.0L252.0 160.0L256.6 160.0L261.2 160.0L265.8 160.0L270.4 160.0L275.0 160.0L279.6 160.0L284.2 160.0L288.8 160.0L293.4 160.0L298.0 160.0"/>
+              <path class="fit dash" d="M22.0 160.0L26.6 160.0L31.2 160.0L35.8 160.0L40.4 160.0L45.0 160.0L49.6 160.0L54.2 160.0L58.8 160.0L63.4 160.0L68.0 160.0L72.6 160.0L77.2 160.0L81.8 160.0L86.4 160.0L91.0 160.0L95.6 160.0L100.2 160.0L104.8 160.0L109.4 159.9L114.0 159.8L118.6 159.7L123.2 159.4L127.8 159.0L132.4 158.3L137.0 157.1L141.6 155.3L146.2 152.7L150.8 148.9L155.4 143.8L160.0 137.0L164.6 128.5L169.2 118.3L173.8 106.6L178.4 93.8L183.0 80.6L187.6 67.9L192.2 56.6L196.8 47.7L201.4 42.0L206.0 40.0L210.6 42.0L215.2 47.7L219.8 56.6L224.4 67.9L229.0 80.6L233.6 93.8L238.2 106.6L242.8 118.3L247.4 128.5L252.0 137.0L256.6 143.8L261.2 148.9L265.8 152.7L270.4 155.3L275.0 157.1L279.6 158.3L284.2 159.0L288.8 159.4L293.4 159.7L298.0 159.8"/>
+              <path class="grid" d="M160 30L160 164"/>
+              <text class="sub" x="114" y="26">Bit 0 sent</text>
+              <text class="sub" x="206" y="26">Bit 1 sent</text>
+              <text class="sub" x="160" y="182">Decision threshold</text>
+              <text class="sub" x="160" y="200">The overlap of the two tails is the bit error probability</text>
+            </svg>
+            <figcaption>Binary detection drawn for this page with made-up values. Noise spreads each received level, and the overlap past the threshold gives errors.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: DIGITAL COMMUNICATIONS ===== -->
+
         <!-- ===== COURSE START: DIGITAL IMAGE PROCESSING ===== -->
         <details class="course" id="digital-image-processing">
           <summary><h3>Digital Image Processing</h3><span class="what">How a picture is captured, stored and improved, first pixel by pixel, then with neighborhood filters and in the frequency domain.</span></summary>

@@ -1403,6 +1403,56 @@
         </details>
         <!-- ===== COURSE END: PULSE CIRCUITS ===== -->
 
+        <!-- ===== COURSE START: RADAR SYSTEMS ===== -->
+        <details class="course" id="radar-systems">
+          <summary><h3>Radar Systems</h3><span class="what">How radar finds the range, speed and direction of a target, and how targets and defenders try to hide from it.</span></summary>
+          <dl class="topics">
+            <div><dt>Principle and history</dt><dd>A radar sends out an electromagnetic wave, and the part scattered back by a target is received. The delay between the two gives the range. Before radar, aircraft were located by sight and by sound mirrors. Radar began with an experiment in 1904, was patented in 1935 and was first deployed in the British Chain Home network. The name stands for radio detection and ranging.</dd></div>
+            <div><dt>Uses, bands and naming</dt><dd>Radars detect, locate, track and image objects for military, aviation, weather and remote-sensing uses. The microwave spectrum is split into lettered bands such as L, S, C and X, each suited to a typical use, and military radars are named by a joint designation system.</dd></div>
+            <div><dt>Waveforms</dt><dd>Continuous-wave radars transmit all the time, and pulsed radars send short pulses. Pulse width, the pulse repetition interval and duty cycle are the main parameters. If the next pulse is sent before the echo from a far target returns, the range becomes ambiguous.</dd></div>
+            <div><dt>Resolution</dt><dd>Range resolution is set by the pulse width, so shorter pulses separate close targets. Angular resolution is set by the beamwidth, which narrows as the antenna grows relative to the wavelength.</dd></div>
+            <div><dt>Radar equation</dt><dd>Received power depends on transmitted power, antenna gain, wavelength and the target&rsquo;s cross section, and it falls with the fourth power of range. Setting the received power to the minimum detectable signal gives the maximum range.</dd></div>
+            <div><dt>Measuring range</dt><dd>Three ways. The pulse method times the echo directly. The frequency-modulated method sends a signal whose frequency sweeps in a triangle and measures the beat between sent and received signals. The phase method compares the phase of the two.</dd></div>
+            <div><dt>Measuring speed</dt><dd>A moving target shifts the frequency of the echo by the Doppler effect, in proportion to its radial velocity and the carrier frequency.</dd></div>
+            <div><dt>Measuring direction</dt><dd>The amplitude method compares the signal strength in different beams. The phase method uses two antennas a distance apart, whose phase difference depends on the angle of arrival.</dd></div>
+            <div><dt>Antennas and scanning</dt><dd>Rotating antennas sweep the beam mechanically. Electronically scanned phased arrays steer it by changing the phase at each element, which allows fast scanning and tracking of many targets.</dd></div>
+            <div><dt>Radar types</dt><dd>Search and surveillance radars, tracking radars, track-while-scan, over-the-horizon radars, weather radars and synthetic-aperture radars that build images from a moving platform. Clutter from ground, sea and weather returns hides targets.</dd></div>
+            <div><dt>Stealth and counterstealth</dt><dd>A small radar cross section comes from shaping and radar-absorbing materials. Counters include bistatic and multistatic radars, where the transmitter and receiver are apart, and passive radars that use other signals. Electronic countermeasures such as noise jammers, transponders and chaff attack the radar in return.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 320 200" role="img" aria-label="Pulse timing for a radar: a transmitted pulse leaves at time zero and a weaker echo returns after a delay tau, which equals twice the range divided by the speed of light.">
+              <defs><marker id="a-rp" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M30 70L300 70"/>
+              <path class="cross" d="M30 150L300 150"/>
+              <path class="curve" d="M50 70V30H62V70"/>
+              <path class="curve" d="M50 150V150H50"/>
+              <path class="curve" d="M190 150V120H202V150"/>
+              <path class="grid" d="M56 70V150"/>
+              <path class="grid" d="M196 70V150"/>
+              <path class="ln" d="M56 172L196 172" marker-end="url(#a-rp)"/>
+              <path class="ln" d="M196 172L56 172" marker-end="url(#a-rp)"/>
+              <text class="sub" x="126" y="190">delay &tau; = 2R / c</text>
+              <text class="sub start" x="56" y="22">Transmitted pulse</text>
+              <text class="sub" x="196" y="110">Echo</text>
+              <text class="sub end" x="300" y="62">Time</text>
+            </svg>
+            <figcaption>Radar pulse timing drawn for this page, not to scale.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: RADAR SYSTEMS ===== -->
+
+        <!-- ===== COURSE START: TELEVISION AND IMAGING SYSTEMS ===== -->
+        <details class="course" id="television-imaging-systems">
+          <summary><h3>Television and Imaging Systems</h3><span class="what">The properties of light and of the human eye that a television or imaging system has to work with.</span></summary>
+          <dl class="topics">
+            <div><dt>Light and photometry</dt><dd>Visible light spans roughly 380 to 780 nanometers. Photometry measures light as the eye sees it, weighted by the eye&rsquo;s sensitivity, which peaks in the green.</dd></div>
+            <div><dt>Photometric quantities</dt><dd>Luminous flux in lumens, luminous intensity in candelas, luminance in candelas per square meter, and illuminance in lux. Surfaces can reflect specularly or diffusely, and a reflection coefficient says how much light returns.</dd></div>
+            <div><dt>Optical image quality</dt><dd>Resolution of the image and of the optics, the aperture and its effect on brightness, depth of focus, and aberrations such as spherical and chromatic.</dd></div>
+            <div><dt>Geometric distortion</dt><dd>Barrel and pincushion distortion from the lens, and the shape errors that scanning in the camera and the display can add.</dd></div>
+          </dl>
+        </details>
+        <!-- ===== COURSE END: TELEVISION AND IMAGING SYSTEMS ===== -->
+
         <!-- ===== COURSE START: WIRELESS SENSOR NETWORKS ===== -->
         <details class="course" id="sensor-networks">
           <summary><h3>Wireless Sensor Networks</h3><span class="what">From the sensing element to the network: how sensor nodes measure, communicate and save energy.</span></summary>

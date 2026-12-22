@@ -1332,6 +1332,44 @@
         </details>
         <!-- ===== COURSE END: NETWORK PROTOCOLS ===== -->
 
+        <!-- ===== COURSE START: NETWORK SECURITY ===== -->
+        <details class="course" id="network-security">
+          <summary><h3>Network Security</h3><span class="what">The goals of security, and the ciphers and hash functions that protect data in transit.</span></summary>
+          <dl class="topics">
+            <div><dt>Security concepts</dt><dd>Information security means protecting data from unauthorized access, change and loss. Security pulls against open communication, so a network has to balance full access against full lockdown. Controls are physical, logical or administrative.</dd></div>
+            <div><dt>Security requirements</dt><dd>Confidentiality, data integrity, authentication, access control, availability, authorization and non-repudiation.</dd></div>
+            <div><dt>Attacks, model and firewalls</dt><dd>Attacks are classified by what they threaten. The network security model places the sender, receiver and a trusted third party around a secure channel, and firewalls filter traffic at the boundary.</dd></div>
+            <div><dt>Cryptology</dt><dd>Cryptography hides a message and cryptanalysis tries to break it. A cipher turns plaintext into ciphertext with a key. A longer key makes brute-force search very much slower, from milliseconds for 32 bits to far beyond the age of the universe for 128 bits.</dd></div>
+            <div><dt>Symmetric encryption</dt><dd>Sender and receiver share one secret key. Block ciphers encrypt fixed-size blocks and stream ciphers encrypt a continuous stream. Block ciphers can run in several modes: ECB, CBC, CFB, OFB and counter mode. AES is the modern standard.</dd></div>
+            <div><dt>Feistel ciphers and DES</dt><dd>A Feistel cipher repeats a round function on two halves of the block, with design choices for block size, key size, number of rounds and subkey generation. DES encrypts 64-bit blocks with a 56-bit key through an initial permutation, 16 rounds and a final permutation. Subkeys come from the key by permuted choices and left rotations, and decryption uses them in reverse order.</dd></div>
+            <div><dt>Multiple encryption</dt><dd>Double and triple DES lengthen the effective key by chaining several DES operations.</dd></div>
+            <div><dt>Public-key encryption</dt><dd>Each user has a public key and a private key. It rests on one-way functions that are easy to compute but hard to invert, with modular arithmetic. The knapsack cryptosystem is an early example.</dd></div>
+            <div><dt>RSA</dt><dd>Based on the difficulty of factoring a large product of two primes. The lecture covers the mathematics, the key generation, encryption and decryption steps, its security and where it is used.</dd></div>
+            <div><dt>RC4 stream cipher</dt><dd>A key stream generator produces pseudorandom bytes that are combined with the data by XOR. A 256-entry state array is set up and shuffled using the key, and the stream then comes from further swaps. It was used in Wi-Fi security protocols.</dd></div>
+            <div><dt>Hash functions</dt><dd>They map a message of any length to a fixed-size digest. Required properties, uses such as integrity checks and signatures, and a classification of designs, with MD5 and SHA-1 as examples.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 330 206" role="img" aria-label="One round of a Feistel cipher. The right half goes into a function with a subkey, the result is combined with the left half, and the two halves swap places for the next round.">
+              <defs><marker id="a-fe" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <rect class="box soft" x="40" y="16" width="70" height="28" rx="5"/><text x="75" y="34.5">L</text>
+              <rect class="box soft" x="200" y="16" width="90" height="28" rx="5"/><text x="245" y="34.5">R</text>
+              <rect class="box hl" x="230" y="66" width="70" height="28" rx="5"/><text x="265" y="84.5">F + subkey</text>
+              <circle class="box" cx="265" cy="126" r="9"/>
+              <text class="sub" x="265" y="130">+</text>
+              <rect class="box soft" x="40" y="152" width="70" height="28" rx="5"/><text x="75" y="170.5">new L</text>
+              <rect class="box soft" x="230" y="152" width="70" height="28" rx="5"/><text x="265" y="170.5">new R</text>
+              <path class="ln" fill="none" d="M265 44V66" marker-end="url(#a-fe)"/>
+              <path class="ln" fill="none" d="M265 94V117" marker-end="url(#a-fe)"/>
+              <path class="ln" fill="none" d="M75 44V126H256" marker-end="url(#a-fe)"/>
+              <path class="ln" fill="none" d="M265 135V152" marker-end="url(#a-fe)"/>
+              <path class="ln" fill="none" d="M215 44V140H75V152" marker-end="url(#a-fe)"/>
+              <text class="sub" x="160" y="198">The halves swap places after every round</text>
+            </svg>
+            <figcaption>A Feistel round drawn for this page.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: NETWORK SECURITY ===== -->
+
         <!-- ===== COURSE START: OPTICAL COMMUNICATIONS ===== -->
         <details class="course" id="optical-communications">
           <summary><h3>Optical Communications</h3><span class="what">How light carries data through a fiber, from the source and the glass to the detector at the far end.</span></summary>

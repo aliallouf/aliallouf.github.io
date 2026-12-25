@@ -443,6 +443,50 @@
         </details>
         <!-- ===== COURSE END: DISTRIBUTED SYSTEMS AND CLOUD/EDGE COMPUTING ===== -->
 
+        <!-- ===== COURSE START: ELECTROMAGNETICS AND ANTENNAS ===== -->
+        <details class="course" id="electromagnetics">
+          <summary><h3>Electromagnetics and Antennas</h3><span class="what">How radio waves travel freely, how they are guided along lines, and how antennas launch them into space.</span></summary>
+          <dl class="topics">
+            <div><dt>Radio waves</dt><dd>Radio signals above about 100 MHz carry telecommunications across a wireless channel, with an antenna at each end. Lower frequencies would need impractically large antennas. The lectures place radio waves in the electromagnetic spectrum and follow their history from Maxwell and Hertz to Marconi and broadcasting.</dd></div>
+            <div><dt>Maxwell&rsquo;s equations</dt><dd>The four equations in differential form, the three constitutive relations (permittivity, permeability and conductivity), and the difference between lossless and lossy media. For a source-free lossless medium they reduce to a wave equation whose elementary solution is a cosine in time and distance. Its phase velocity is one over the square root of permittivity times permeability, and the propagation constant grows linearly with frequency.</dd></div>
+            <div><dt>Plane waves</dt><dd>Far from a source, the spherical wavefronts look like planes. The electric and magnetic fields are orthogonal to each other and to the direction of travel, their ratio is the intrinsic impedance of the medium, and the phase is constant on each plane. Phasors separate the time and space dependence.</dd></div>
+            <div><dt>Reflection at a boundary</dt><dd>At normal incidence on a boundary between two lossless dielectrics, matching the tangential fields gives reflection and transmission coefficients, and the incident and reflected waves add into a standing pattern. In a lossy medium the permittivity becomes complex, the wave is attenuated, the medium is dispersive, and good conductors behave very differently from dielectrics.</dd></div>
+            <div><dt>Oblique incidence</dt><dd>With a propagation vector for each wave, the angles of incidence, reflection and transmission are tied by Snell&rsquo;s laws. Reflection differs for perpendicular and parallel polarization. Only the parallel case has a Brewster angle with no reflection, and beyond the critical angle there is total internal reflection.</dd></div>
+            <div><dt>Polarization and energy</dt><dd>Two field components with different amplitudes and a phase difference trace a line, a circle or an ellipse, in a left- or right-handed sense. Power flow is the Poynting vector, whose time average gives the power density carried by the wave.</dd></div>
+            <div><dt>Guided propagation</dt><dd>Free waves exist at every frequency and are transverse (TEM). In a waveguide, a metal pipe filled with a dielectric, the field has longitudinal components, the modes are labeled TE and TM with two indices, and each mode stops propagating below its cutoff frequency, so bandwidth is limited.</dd></div>
+            <div><dt>Transmission lines</dt><dd>Impedance, characteristic impedance and matching. A matched line has no reflection and delivers all power to the load. Short- and open-circuited lines carry standing waves, a line resonates at lengths set by the wavelength, and a quarter-wavelength section can transform one impedance into another.</dd></div>
+            <div><dt>Coaxial cable and microstrip</dt><dd>The coaxial cable carries a TEM wave between an inner and an outer conductor. Planar lines such as microstrip connect parts on printed boards. The notes work through effective permittivity, characteristic impedance, and the extra reflection caused by a rectangular bend.</dd></div>
+            <div><dt>Networks and scattering parameters</dt><dd>A network has ports, and Z-parameters relate voltages to currents. At high frequency, scattering parameters describe reflected and transmitted waves instead, measured with a scalar or vector network analyzer after calibration. Losses come from conductor heating, the dielectric and mismatch, and the voltage standing wave ratio follows from the reflection.</dd></div>
+            <div><dt>Antenna basics</dt><dd>An antenna turns a guided wave into a free wave and the reverse, and by reciprocity both directions behave alike. Radiation comes from accelerated charges on the conductors. The space around it splits into reactive near-field, radiating near-field and far-field regions, described in spherical coordinates.</dd></div>
+            <div><dt>Antenna parameters</dt><dd>Radiation pattern, half-power beamwidth, side lobes, directivity, gain (directivity with efficiency), bandwidth, input impedance and the polarization pattern.</dd></div>
+            <div><dt>Antenna types</dt><dd>The elementary dipole is solved with the vector and scalar potentials. Wire antennas such as the half-wavelength dipole sum many small dipoles. Aperture antennas, like a slot, use Huygens&rsquo; principle. Patch antennas are flat, can have several resonant frequencies, and suit higher frequencies and low power.</dd></div>
+            <div><dt>Antenna arrays</dt><dd>A linear array multiplies the element pattern by an array factor, which sets the main beam and the nulls and raises the intensity in one direction. In a phased array, the phase of each element is controlled to steer the beam.</dd></div>
+            <div><dt>Practice in MATLAB</dt><dd>Short exercises on plane waves along an axis, with and without attenuation, in two dimensions, and in a medium of relative permittivity 9. They also cover the electric and magnetic field vectors, polarization curves, incident, reflected and total fields, and a surface of the field in space and time.</dd></div>
+            <div><dt>Connections</dt><dd>Waveguide theory returns in <a href="#microwaves">microwaves</a>, antennas and arrays in <a href="#radar-systems">radar systems</a>, and the radio channel in <a href="#wireless-devices">wireless devices and networks</a>.</dd></div>
+          </dl>
+          <figure>
+            <svg class="d" viewBox="0 0 340 216" role="img" aria-label="A plane wave meets a flat boundary between two media. The incident ray comes in at angle theta i from the normal, the reflected ray leaves at the same angle, and the transmitted ray bends toward the normal in the second medium.">
+              <defs><marker id="a-ob" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path class="head" d="M0 0L10 5L0 10z"/></marker></defs>
+              <path class="cross" d="M20 110L320 110"/>
+              <path class="grid" d="M170 20V200"/>
+              <path class="ln" d="M60 30L164 106" marker-end="url(#a-ob)"/>
+              <path class="ln" d="M176 106L280 30" marker-end="url(#a-ob)"/>
+              <path class="ln" d="M176 114L222 200" marker-end="url(#a-ob)"/>
+              <text class="sub start" x="26" y="100">Medium 1</text>
+              <text class="sub start" x="26" y="130">Medium 2</text>
+              <text class="sub" x="150" y="84">&theta;i</text>
+              <text class="sub" x="196" y="84">&theta;r</text>
+              <text class="sub start" x="176" y="152">&theta;t</text>
+              <text class="sub" x="76" y="22">incident</text>
+              <text class="sub" x="272" y="22">reflected</text>
+              <text class="sub start" x="236" y="204">transmitted</text>
+              <text class="sub end" x="300" y="128">n1 sin &theta;i = n2 sin &theta;t</text>
+            </svg>
+            <figcaption>Oblique incidence at a flat boundary, drawn for this page: the reflected angle equals the incident angle, and the transmitted ray bends toward the normal in a denser medium.</figcaption>
+          </figure>
+        </details>
+        <!-- ===== COURSE END: ELECTROMAGNETICS AND ANTENNAS ===== -->
+
         <!-- ===== COURSE START: MEASUREMENTS ===== -->
         <details class="course" id="measurements">
           <summary><h3>Measurements</h3><span class="what">How to measure, how well to trust a result, and how instruments turn real signals into numbers.</span></summary>

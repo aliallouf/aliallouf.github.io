@@ -4,13 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ali Allouf: Telecommunications and Data Science Engineer </title>
-  <meta name="description" content="Portfolio of Ali Allouf">
+  <meta name="description" content="Portfolio of Ali Allouf, telecommunications and data science engineer: wireless communications, IoT, computer networks, digital twins and machine learning.">
   <meta property="og:title" content="Ali Allouf">
-  <meta property="og:description" content="">
+  <meta property="og:description" content="Telecommunications and data science engineer: wireless communications, IoT, computer networks, digital twins and machine learning.">
+  <meta property="og:url" content="https://aliallouf.github.io/">
+  <link rel="canonical" href="https://aliallouf.github.io/">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=2">
-  <style>#certifications dd { margin-top: 0.55rem; line-height: 1.55; }</style>
+  <style>#certifications dd { margin-top: 0.55rem; line-height: 1.55; }
+  .proj figure{margin:0.9rem 0 0}.proj figure svg,.proj figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule)}.proj figure svg .s{font-size:12px;fill:var(--muted)}.proj figure svg .b{font-size:14px;font-weight:700}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,6 +24,7 @@
       <a href="#background">Background</a>
       <a href="#experience">Experience</a>
       <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
       <a href="#publication">Publications</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -105,9 +109,63 @@
       </div>
     </section>
 
+    <section class="block wrap" id="projects">
+      <h2>Projects</h2>
+      <div class="body">
+        <article class="proj">
+          <h3>Smart home with predictive energy control</h3>
+          <p class="kind">Group project. Python, TensorFlow, MQTT, Raspberry Pi 5, Zigbee, LoRa</p>
+          <figure><svg viewBox="0 0 640 250" role="img" aria-label="Smart home architecture: Zigbee room nodes and a LoRa garage node send readings to a Raspberry Pi 5 gateway over MQTT. A Bi-LSTM forecasts the load and the gateway switches off non-essential loads when a spike is predicted." font-family="Jakarta, system-ui, sans-serif" font-size="14" fill="var(--ink)"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--asphalt)"/></marker></defs><rect x="20" y="30" width="150" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="95.0" y="52.0" text-anchor="middle" font-weight="600">Rooms 1 and 2</text><text x="95.0" y="68.0" text-anchor="middle" class="s">Zigbee nodes</text><rect x="20" y="100" width="150" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="95.0" y="122.0" text-anchor="middle" font-weight="600">Garage</text><text x="95.0" y="138.0" text-anchor="middle" class="s">LoRa node</text><rect x="20" y="170" width="150" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="95.0" y="192.0" text-anchor="middle" font-weight="600">Garage lock</text><text x="95.0" y="208.0" text-anchor="middle" class="s">ESP32 BLE</text><rect x="250" y="80" width="150" height="90" rx="3" fill="var(--marking)" stroke="var(--asphalt)" stroke-width="1.5"/><text x="325.0" y="122.0" text-anchor="middle" font-weight="600">Pi 5 gateway</text><text x="325.0" y="138.0" text-anchor="middle" class="s">MQTT broker</text><rect x="480" y="40" width="140" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="550.0" y="67.0" text-anchor="middle" font-weight="600">Bi-LSTM</text><text x="550.0" y="83.0" text-anchor="middle" class="s">21 features, 60 min</text><rect x="480" y="150" width="140" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="550.0" y="177.0" text-anchor="middle" font-weight="600">Load shedding</text><text x="550.0" y="193.0" text-anchor="middle" class="s">heater, lights off</text><line x1="170" y1="55" x2="250" y2="110" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="170" y1="125" x2="250" y2="125" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="170" y1="195" x2="250" y2="145" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="400" y1="110" x2="480" y2="75" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="480" y1="75" x2="400" y2="100" stroke="var(--asphalt)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ah)"/><line x1="400" y1="140" x2="480" y2="175" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><text x="440" y="132" text-anchor="middle" class="s" fill="var(--muted)">forecast</text></svg></figure>
+          <p>A Raspberry Pi gateway collects room sensors over Zigbee and LoRa and forecasts the home load with a Bi-LSTM network. When it predicts a spike, it switches off non-essential loads before the limit is reached.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/Smart-Home-Predictive-Energy">View code on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>Smart museum emotion analytics on AWS</h3>
+          <p class="kind">Python, TensorFlow and Keras, AWS IoT Core, Lambda, DynamoDB, CloudWatch, SNS</p>
+          <figure><svg viewBox="0 0 640 190" role="img" aria-label="Smart museum pipeline: a Raspberry Pi 5 runs a CNN on camera frames and sends anonymized emotion data over MQTT to AWS IoT Core, then Lambda stores it in DynamoDB. CloudWatch shows statistics and SNS emails reports to curators." font-family="Jakarta, system-ui, sans-serif" font-size="14" fill="var(--ink)"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--asphalt)"/></marker></defs><rect x="10" y="20" width="110" height="60" rx="3" fill="var(--marking)" stroke="var(--asphalt)" stroke-width="1.5"/><text x="65.0" y="47.0" text-anchor="middle" font-weight="600">Pi 5 + camera</text><text x="65.0" y="63.0" text-anchor="middle" class="s">CNN on device</text><rect x="150" y="20" width="110" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="205.0" y="47.0" text-anchor="middle" font-weight="600">IoT Core</text><text x="205.0" y="63.0" text-anchor="middle" class="s">MQTT</text><rect x="290" y="20" width="110" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="345.0" y="47.0" text-anchor="middle" font-weight="600">Lambda</text><text x="345.0" y="63.0" text-anchor="middle" class="s">process</text><rect x="430" y="20" width="110" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="485.0" y="47.0" text-anchor="middle" font-weight="600">DynamoDB</text><text x="485.0" y="63.0" text-anchor="middle" class="s">emotion records</text><rect x="290" y="110" width="110" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="345.0" y="137.0" text-anchor="middle" font-weight="600">CloudWatch</text><text x="345.0" y="153.0" text-anchor="middle" class="s">statistics</text><rect x="430" y="110" width="110" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="485.0" y="137.0" text-anchor="middle" font-weight="600">SNS</text><text x="485.0" y="153.0" text-anchor="middle" class="s">curator emails</text><line x1="120" y1="50" x2="150" y2="50" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="260" y1="50" x2="290" y2="50" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="400" y1="50" x2="430" y2="50" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="345" y1="80" x2="345" y2="110" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="400" y1="140" x2="430" y2="140" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><text x="565" y="54" class="s" fill="var(--muted)">daily</text><text x="565" y="70" class="s" fill="var(--muted)">reports</text></svg></figure>
+          <p>A camera node on a Raspberry Pi 5 detects visitor emotions with a CNN and sends only anonymized results to the cloud. Serverless functions store them and email curators daily statistics per artwork and per hour.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/SmartMuseum-EmotionAnalytics-AWS">View code on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>Uplink NOMA with successive interference cancellation</h3>
+          <p class="kind">MATLAB, 5G wireless</p>
+          <figure><img src="assets/projects/noma-uplink.png" alt="Three plots for four uplink users: received power at the base station, rate against transmit power, and bit error rate against transmit power with successive interference cancellation." width="1000" loading="lazy"></figure>
+          <p>Four users share one band and the base station separates them one by one, strongest first. Analytic rates, a step-by-step trace and a Monte Carlo run of the full chain all agree.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/noma-uplink-sic-k-users">View code on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>Downlink NOMA with successive interference cancellation</h3>
+          <p class="kind">MATLAB, 5G wireless</p>
+          <figure><svg viewBox="0 0 640 190" role="img" aria-label="Downlink NOMA with three users. The base station sends one superimposed signal with power shares 0.05, 0.20 and 0.75 to users at 200, 500 and 1000 meters. Rates are 96.9, 22.8 and 19.0 megabits per second. The nearest user cancels the two stronger signals before decoding its own." font-family="Jakarta, system-ui, sans-serif" font-size="14" fill="var(--ink)"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--asphalt)"/></marker></defs><rect x="10" y="60" width="110" height="70" rx="3" fill="var(--marking)" stroke="var(--asphalt)" stroke-width="1.5"/><text x="65.0" y="92.0" text-anchor="middle" font-weight="600">Base station</text><text x="65.0" y="108.0" text-anchor="middle" class="s">one signal, 3 users</text><rect x="250" y="10" width="170" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="335.0" y="32.0" text-anchor="middle" font-weight="600">UE1, 200 m</text><text x="335.0" y="48.0" text-anchor="middle" class="s">share 0.05</text><rect x="250" y="70" width="170" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="335.0" y="92.0" text-anchor="middle" font-weight="600">UE2, 500 m</text><text x="335.0" y="108.0" text-anchor="middle" class="s">share 0.20</text><rect x="250" y="130" width="170" height="50" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="335.0" y="152.0" text-anchor="middle" font-weight="600">UE3, 1000 m</text><text x="335.0" y="168.0" text-anchor="middle" class="s">share 0.75</text><line x1="120" y1="85" x2="250" y2="35" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="120" y1="95" x2="250" y2="95" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="120" y1="105" x2="250" y2="155" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><text x="440" y="32" class="b">96.9 Mbit/s</text><text x="440" y="52" class="s" fill="var(--muted)">cancels UE3, then UE2</text><text x="440" y="92" class="b">22.8 Mbit/s</text><text x="440" y="112" class="s" fill="var(--muted)">cancels UE3</text><text x="440" y="152" class="b">19.0 Mbit/s</text><text x="440" y="172" class="s" fill="var(--muted)">decodes directly</text></svg></figure>
+          <p>The base station superimposes three users&rsquo; signals with different power shares, and each user cancels the stronger ones before decoding its own. Rates from the formulas are checked against a bit-level Monte Carlo simulation.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/noma-downlink-sic-k-users">View code on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>Subnet calculator</h3>
+          <p class="kind">JavaScript, runs in the browser, automated tests</p>
+          <figure><img src="assets/projects/subnet-vlsm.png" alt="Screenshot of the subnet calculator showing a variable-length subnet allocation of 170.1.2.0/24 into five subnets with a colored address map." width="1000" loading="lazy"></figure>
+          <p>An IPv4 tool that shows every step of FLSM and VLSM subnetting, with a binary view and a colored address map. It follows the hand method taught in networking courses and is checked by tests against course examples.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/subnet-calculator">View code on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>CIFAR-10 image classification</h3>
+          <p class="kind">Python, TensorFlow and Keras</p>
+          <figure><svg viewBox="0 0 640 130" role="img" aria-label="CIFAR-10 classifier: a 32 by 32 color image passes through three convolution and pooling blocks with dropout, then dense layers, and ends in ten class scores." font-family="Jakarta, system-ui, sans-serif" font-size="14" fill="var(--ink)"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--asphalt)"/></marker></defs><rect x="10" y="35" width="90" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="55.0" y="62.0" text-anchor="middle" font-weight="600">Image</text><text x="55.0" y="78.0" text-anchor="middle" class="s">32 x 32 x 3</text><rect x="130" y="35" width="90" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="175.0" y="62.0" text-anchor="middle" font-weight="600">Block 1</text><text x="175.0" y="78.0" text-anchor="middle" class="s">conv + pool</text><rect x="250" y="35" width="90" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="295.0" y="62.0" text-anchor="middle" font-weight="600">Block 2</text><text x="295.0" y="78.0" text-anchor="middle" class="s">conv + pool</text><rect x="370" y="35" width="90" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="415.0" y="62.0" text-anchor="middle" font-weight="600">Block 3</text><text x="415.0" y="78.0" text-anchor="middle" class="s">conv + pool</text><rect x="490" y="35" width="60" height="60" rx="3" fill="#fff" stroke="var(--asphalt)" stroke-width="1.5"/><text x="520.0" y="62.0" text-anchor="middle" font-weight="600">Dense</text><text x="520.0" y="78.0" text-anchor="middle" class="s">dropout</text><rect x="575" y="35" width="55" height="60" rx="3" fill="var(--marking)" stroke="var(--asphalt)" stroke-width="1.5"/><text x="602.5" y="62.0" text-anchor="middle" font-weight="600">10</text><text x="602.5" y="78.0" text-anchor="middle" class="s">classes</text><line x1="100" y1="65" x2="130" y2="65" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="220" y1="65" x2="250" y2="65" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="340" y1="65" x2="370" y2="65" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="460" y1="65" x2="490" y2="65" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/><line x1="550" y1="65" x2="575" y2="65" stroke="var(--asphalt)" stroke-width="1.5" marker-end="url(#ah)"/></svg></figure>
+          <p>A convolutional network that sorts small color images into ten classes of animals and vehicles. The notebook covers data exploration, training with early stopping and predictions on uploaded photos.</p>
+          <p class="methods"><a href="https://github.com/aliallouf/cifar10-image-classification">View code on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
     <section class="block wrap" id="publication">
       <h2>Publications</h2>
       <div class="body">
+        <article>
+          <h3>Optimal Bayesian Neural Network based Decision Support System for Mitotic Nuclei Detection on Histopathologic Imaging</h3>
+          <p class="kind">International Journal of Advances in Applied Computational Intelligence, vol. 7, no. 1, pp. 1&ndash;16, 2025</p>
+          <p><strong>A. Allouf</strong></p>
+          <p class="methods"><a href="https://www.americaspg.com/journal/31/article/3478">Read the paper</a></p>
+        </article>
         <article>
           <h3>On Two Novel Generalized Versions of Diffie-Hellman Key Exchange Algorithm Based on Neutrosophic and Split-Complex Integers and their Complexity Analysis</h3>
           <p class="kind">International Journal of Neutrosophic Science, vol. 25, no. 2, pp. 1–10, 2025</p>
@@ -220,6 +278,7 @@
           <li><a href="mailto:ali1allouf@gmail.com">Email me</a></li>
           <li><a href="https://github.com/aliallouf">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/ali-allouf-586235282/">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=BnS3fkAAAAAJ&amp;hl=en">Google Scholar</a></li>
           <li><a href="assets/Ali_Allouf_CV.pdf">Download my CV (PDF)</a></li>
         </ul>  
       </div>
